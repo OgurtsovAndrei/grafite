@@ -97,7 +97,7 @@ public:
     template <class t_value>
     bool check_presence(const t_value a, const t_value b) const
     {
-        return (ef.rank(a) != ef.rank(b + 1));
+        return (ef.rankv2(a) != ef.rankv2(b + 1));
     }
 
     template <class t_value>
